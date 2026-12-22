@@ -39,13 +39,22 @@ const ROTEIRO={
    "d": 2
   },
   {
-   "t": "audio",
-   "v": "https://track.nexustracker.online/f/fd2bd6e6f522f/audio-1-abertura.mp3",
-   "d": 8
+   "t": "img",
+   "v": "https://track.nexustracker.online/f/fd2bd6e6f522f/img-1-pao.jpg",
+   "d": 3
   },
   {
    "t": "wait",
-   "d": 20
+   "d": 2
+  },
+  {
+   "t": "audio",
+   "v": "https://track.nexustracker.online/f/fd2bd6e6f522f/audio-1-abertura-v2.mp3",
+   "d": 7
+  },
+  {
+   "t": "wait",
+   "d": 15
   },
   {
    "t": "txt",
@@ -54,7 +63,7 @@ const ROTEIRO={
   },
   {
    "t": "wait",
-   "d": 6
+   "d": 5
   },
   {
    "t": "txt",
@@ -63,25 +72,7 @@ const ROTEIRO={
   },
   {
    "t": "wait",
-   "d": 3
-  },
-  {
-   "t": "img",
-   "v": "https://track.nexustracker.online/f/fd2bd6e6f522f/img-1-pao.jpg",
-   "d": 3
-  },
-  {
-   "t": "wait",
-   "d": 6
-  },
-  {
-   "t": "txt",
-   "v": "Olha o que vai chegar no seu celular 👇\n\n🍞 Pão quentinho sem açúcar na massa\n🍰 Bolos de vó\n🍮 A sobremesa de volta\n☕ Café, almoço, jantar e lanches\n🎄 A mesa de Natal completa",
-   "d": 7
-  },
-  {
-   "t": "wait",
-   "d": 4
+   "d": 5
   },
   {
    "t": "img",
@@ -90,12 +81,21 @@ const ROTEIRO={
   },
   {
    "t": "wait",
-   "d": 6
+   "d": 4
   },
   {
    "t": "txt",
-   "v": "E o melhor: *você recebe primeiro e contribui depois.* Combinado justo, né?\n\nPosso te mandar agora? 🧡",
-   "d": 5
+   "v": "✨ *Olha o que vai chegar no seu celular hoje* ✨\n\n🍞 *Pão quentinho* sem açúcar na massa, para passar a manteiga e ver derreter\n🍰 *Bolos de vó* para o café da tarde\n🍮 *A sobremesa de volta* no almoço de domingo\n☕ *Café da manhã* de dar água na boca\n🍲 *Almoço, jantar e lanches* que a casa inteira come junto\n🎄 *A mesa de Natal completa*, para ninguém ficar só olhando 🧡\n\nSão *9 materiais*, com passo a passo e ingrediente de supermercado.",
+   "d": 7
+  },
+  {
+   "t": "wait",
+   "d": 8
+  },
+  {
+   "t": "txt",
+   "v": "E agora a parte que quase ninguém faz 👇\n\n*Eu te mando tudo ANTES de você pagar qualquer coisa.* 🤝\n\nVocê abre, olha receita por receita e pode até fazer uma hoje mesmo. Gostou? Aí contribui com o valor que couber no seu bolso.\n\nSem cartão e sem mensalidade. *Quem confia primeiro sou eu.* 🧡\n\nPosso te mandar agora? 🧡",
+   "d": 7
   }
  ],
  "abertura_f1": [
@@ -264,7 +264,7 @@ const ROTEIRO={
   },
   {
    "t": "audio",
-   "v": "https://track.nexustracker.online/f/fd2bd6e6f522f/audio-2-contribuicao.mp3",
+   "v": "https://track.nexustracker.online/f/fd2bd6e6f522f/audio-2-contribuicao-v2.mp3",
    "d": 5
   },
   {
@@ -504,7 +504,7 @@ const ROTEIRO={
   },
   {
    "t": "audio",
-   "v": "https://track.nexustracker.online/f/fd2bd6e6f522f/audio-3-bonus.mp3",
+   "v": "https://track.nexustracker.online/f/fd2bd6e6f522f/audio-3-bonus-v2.mp3",
    "d": 6
   },
   {
