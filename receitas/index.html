@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#5a2a12">
+<title>Dra. Fátima · Receitas com muito menos açúcar</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Nunito,system-ui,sans-serif;background:#fff6e8;color:#3b2416;line-height:1.5;padding-bottom:104px}
+.wrap{max-width:480px;margin:0 auto;padding:0 18px}
+header{background:#5a2a12;color:#fff;text-align:center;padding:13px;font-weight:900;letter-spacing:.3px}
+header b{color:#ffc83d}
+.hero{position:relative;max-width:480px;margin:0 auto}
+.hero img{display:block;width:100%;height:auto}
+.hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:30px;background:linear-gradient(transparent,#fff6e8)}
+.tag{position:absolute;z-index:1;left:14px;top:14px;background:#fff;border-radius:999px;padding:8px 16px 8px 12px;box-shadow:0 6px 20px #0002;font-weight:800;font-size:14px;display:flex;gap:8px;align-items:center}
+.tag i{width:10px;height:10px;border-radius:50%;background:#2fbf5f}
+h1{font-family:Fraunces,serif;font-weight:900;font-size:34px;line-height:1.12;color:#5a2a12;text-align:center;margin-top:6px}
+h1 em{font-style:normal;color:#d9481f}
+.sub{text-align:center;font-size:17px;margin:12px 0 20px}
+.btn{display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;min-height:68px;border-radius:18px;background:linear-gradient(#2ecc5e,#1c9e45);color:#fff;text-decoration:none;font-weight:900;font-size:20px;box-shadow:0 5px 0 #12702f,0 12px 26px #1c9e4555;animation:p 1.8s infinite}
+.btn small{font-weight:700;font-size:13px;opacity:.95}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 #12702f}
+@keyframes p{50%{transform:scale(1.025)}}
+@media(prefers-reduced-motion:reduce){.btn{animation:none}}
+.trust{text-align:center;font-size:13px;color:#5c6e61;margin-top:14px;font-weight:700}
+h2{font-family:Fraunces,serif;font-size:26px;color:#5a2a12;text-align:center;margin:38px 0 16px;line-height:1.2}
+.card{background:#fff;border-radius:18px;padding:15px 16px;margin-bottom:11px;display:flex;gap:14px;align-items:center;box-shadow:0 4px 16px #5a2a1212}
+.card span{font-size:28px;width:52px;height:52px;flex:none;display:grid;place-items:center;border-radius:14px;background:#f3ecdd}
+.card b{display:block;color:#5a2a12}
+.card p{font-size:14px;color:#5c6e61}
+.shot{display:block;width:100%;border-radius:20px;box-shadow:0 14px 34px #0003;margin-bottom:20px}
+.steps{background:#5a2a12;color:#fff;border-radius:22px;padding:6px 20px;counter-reset:s;list-style:none}
+.steps li{counter-increment:s;display:flex;gap:14px;padding:16px 0;border-bottom:1px solid #ffffff22;font-weight:700}
+.steps li:last-child{border:0}
+.steps li:before{content:counter(s);flex:none;width:32px;height:32px;border-radius:50%;background:#ffc83d;color:#5a2a12;display:grid;place-items:center;font-weight:900}
+footer{margin-top:36px;text-align:center;font-size:12px;color:#7d8b81;padding:0 18px}
+footer a{color:inherit}
+.fix{position:fixed;left:0;right:0;bottom:0;padding:12px 18px calc(14px + env(safe-area-inset-bottom));background:#fff6e8f2;border-top:1px solid #5a2a1214;}
+.fix .btn{max-width:444px;margin:0 auto;min-height:60px}
+.topo .intro{padding-top:2px}
+h1{font-size:clamp(28px,8.4vw,38px)}
+.sub{font-size:clamp(15px,4.3vw,17px);margin:10px 0 14px}
+.sub b{color:#5a2a12}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;list-style:none;margin:0 0 16px}
+.nums li{background:#fff;border-radius:14px;padding:9px 4px;text-align:center;font-size:11.5px;line-height:1.3;color:#5c6e61;font-weight:700;box-shadow:0 4px 14px #5a2a1212}
+.nums b{display:block;font-family:Fraunces,serif;font-size:clamp(18px,5.6vw,23px);color:#d9481f}
+img{max-width:100%}
+@media(max-width:859px){.hero img{height:31vh;height:31svh;min-height:170px;max-height:480px;object-fit:cover;object-position:50% 8%}
+.sub{margin:8px 0 12px;line-height:1.4}.nums{margin-bottom:12px}.nums li{padding:7px 4px}.intro .btn{min-height:62px}}
+.fix{transform:translateY(110%);transition:transform .25s}.fix.on{transform:none}
+@media(max-width:359px){.wrap{padding:0 13px}.btn{font-size:17px}.nums li{font-size:10.5px}.tag{font-size:12px}}
+@media(min-width:860px){
+.topo{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;max-width:1000px;margin:32px auto 0;padding:0 24px}
+.hero{max-width:none;width:100%;margin:0}.hero img{border-radius:26px;height:600px;object-fit:cover;object-position:50% 20%}.hero:after{display:none}
+.topo .intro{max-width:none;padding:0}.topo h1{font-size:46px;text-align:left}.topo .sub{text-align:left;font-size:18px}.topo .trust{text-align:left}
+main.wrap{max-width:640px}.fix{display:none}body{padding-bottom:40px}}
+</style>
+</head>
+<body>
+<header>🧡 Receitas da <b>Dra. Fátima</b></header>
+<section class="topo">
+<div class="hero">
+  <img src="img/fatima.jpg" alt="Dra. Fátima">
+  <div class="tag"><i></i>Dra. Fátima · Médica e Nutricionista</div>
+</div>
+<div class="wrap intro">
+  <h1>Pão, bolo e sobremesa <em>com muito menos açúcar</em></h1>
+  <p class="sub">Sou <b>médica e nutricionista</b> e separei receitas com ingrediente de supermercado, para você sentar à mesa com gosto, sem passar vontade.</p>
+  <a class="btn go" id="topo" href="chat/">QUERO AS RECEITAS 🍞<small>Falar comigo agora</small></a>
+  <p class="trust">🧡 Receba primeiro. Contribua depois, só se gostar.</p>
+</div>
+</section>
+<main class="wrap">
+  <h2>Cansou de só olhar os outros comerem?</h2>
+  <div class="card"><span>🍞</span><div><b>Pão quentinho</b><p>Sem açúcar na massa, até de frigideira em 10 minutos.</p></div></div>
+  <div class="card"><span>🍰</span><div><b>Bolos de vó e sobremesas</b><p>O doce do domingo de volta à mesa.</p></div></div>
+  <div class="card"><span>🍲</span><div><b>Café, almoço, jantar e lanches</b><p>Comida de verdade, do jeito que se faz em casa.</p></div></div>
+  <div class="card"><span>🎄</span><div><b>Extra de Natal</b><p>A ceia também é sua.</p></div></div>
+  <a class="btn go" href="chat/">QUERO RECEBER AGORA<small>Leva menos de 1 minuto para começar</small></a>
+  <h2>Como funciona</h2>
+  <ol class="steps">
+    <li>Você conversa rapidinho por aqui.</li>
+    <li>Recebe os materiais e confere com calma.</li>
+    <li>Gostou? Contribua com o que o seu coração mandar.</li>
+  </ol>
+  
+</main>
+<footer>
+  <p>Fonts Nexus Ltda · CNPJ 67.232.158/0001-68<br><a href="termos.html">Termos</a> · <a href="privacidade.html">Privacidade</a></p>
+</footer>
+<div class="fix" id="fix"><a class="btn go" href="chat/">QUERO AS RECEITAS 🍞</a></div>
+<script src="https://track.nexustracker.online/t.js" data-api="https://track.nexustracker.online" defer></script>
+<script>
+(function(){
+var T='https://track.nexustracker.online',API=T+'/pix',q=new URLSearchParams(location.search),o={};
+['gclid','gbraid','wbraid','ttclid','utm_source','utm_medium','utm_campaign','utm_content','utm_term','campaign_id','adgroup_id','creative_id','acct'].forEach(function(k){if(q.get(k))o[k]=q.get(k)});
+var sid=localStorage.getItem('pn_sid');if(!sid){sid=Date.now().toString(36)+Math.random().toString(36).slice(2,12);localStorage.setItem('pn_sid',sid)}
+if(Object.keys(o).length)localStorage.setItem('pn_origem',JSON.stringify(o));else{try{o=JSON.parse(localStorage.getItem('pn_origem')||'{}')}catch(e){}}
+function code(){var c=window.tkRef&&window.tkRef();if(c)localStorage.setItem('pn_code',c);return c||localStorage.getItem('pn_code')||''}
+function ev(e,l){try{fetch(API+'/evento',{method:'POST',keepalive:true,headers:{'Content-Type':'text/plain'},body:JSON.stringify({sid:sid,ev:e,l:l||'',code:code(),origem:o})}).catch(function(){})}catch(x){}}
+ev('pressel','Viu a pressel');setTimeout(code,2500);
+document.querySelectorAll('.go').forEach(function(a){
+  a.href='chat/'+location.search;
+  a.addEventListener('click',function(e){
+    e.preventDefault();var c=code();
+    try{if(c)fetch(T+'/api/pass',{method:'POST',keepalive:true,headers:{'Content-Type':'text/plain'},body:JSON.stringify({code:c})}).catch(function(){})}catch(x){}
+    ev('cta','Clicou em Quero as receitas');
+    setTimeout(function(){location.replace(a.href)},180);   // replace: a pressel sai do histórico
+  });
+});
+})();
+</script>
+<script>
+(function(){var f=document.getElementById('fix'),t=document.getElementById('topo');
+function v(){f.classList.toggle('on',t.getBoundingClientRect().bottom<0)}
+addEventListener('scroll',v,{passive:true});v()})();
+</script>
+</body>
+</html>
