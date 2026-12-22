@@ -83,7 +83,7 @@ form.has .opt{display:none}
 </head>
 <body>
 <div id="app">
-<header><img src="avatar.jpg" alt=""><div class="who"><b>Dra. Fátima</b><span id="st">online</span></div></header>
+<header><img src="avatar.jpg?v=2" alt=""><div class="who"><b>Dra. Fátima</b><span id="st">online</span></div></header>
 <div id="msgs"><div class="day">Hoje</div></div>
 <form id="f"><div class="bar"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8.5 14a4.5 4.5 0 007 0M9 9.500h.01M15 9.500h.01"/></svg><input id="in" placeholder="Mensagem" readonly tabindex="-1" inputmode="none"><span class="opt"><svg viewBox="0 0 24 24"><path d="M20 11l-8.500 8.500a5 5 0 01-7-7L13 4a3.300 3.300 0 014.700 4.700L9.500 17a1.700 1.700 0 01-2.400-2.400L15 7"/></svg></span><span class="opt"><svg viewBox="0 0 24 24"><path d="M4 8h3l2-2.500h6L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.500"/></svg></span></div><button aria-label="Enviar"><span class="opt"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3"/></svg></span><span id="snd" hidden><svg viewBox="0 0 24 24" style="fill:currentColor;stroke:none"><path d="M3 20l18-8L3 4v6l12 2-12 2z"/></svg></span></button></form>
 </div>
@@ -145,7 +145,7 @@ async function baixa(a,mt,m){
 }
 function voz(d,m){
   var w=el('div','aud'),av=el('div','ava'),sp=el('button','spd'),b=el('button','play'),on=el('div','wave'),du=el('span','dur'),au=new Audio(m.v);
-  av.innerHTML='<img src="avatar.jpg" alt="">'+MIC;sp.type=b.type='button';sp.textContent='1×';b.innerHTML=PLAY;au.preload='metadata';du.textContent='0:00';audios.push(au);
+  av.innerHTML='<img src="avatar.jpg?v=2" alt="">'+MIC;sp.type=b.type='button';sp.textContent='1×';b.innerHTML=PLAY;au.preload='metadata';du.textContent='0:00';audios.push(au);
   var seed=m.v.length,bars=[];
   for(var j=0;j<34;j++){seed=(seed*31+m.v.charCodeAt(j%m.v.length)+j*17)%997;var x=el('i');x.style.height=(4+seed%22)+'px';on.appendChild(x);bars.push(x)}
   var dot=el('b');on.appendChild(dot);
