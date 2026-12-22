@@ -246,6 +246,15 @@ const ROTEIRO={
   },
   {
    "t": "txt",
+   "v": "E tem mais 🎁 Assim que a sua contribuição cair, você recebe também:\n\n🎁 *Presente:* O Açúcar Escondido no seu Mercado\n📅 *30 dias de cardápio pronto*, com a lista do mercado\n✨ Leite condensado caseiro e outros segredos\n🥗 Saladas que matam a fome\n🍵 Chás e sucos\n📝 Seu diário de glicemia\n🎄 Panetone, rabanada e a ceia de Natal",
+   "d": 6
+  },
+  {
+   "t": "wait",
+   "d": 5
+  },
+  {
+   "t": "txt",
    "v": "Agora conto com a sua palavra. Contribua com o valor que o seu coração mandar, para este projeto continuar de pé:\n\n🧡 R$24,90 - Contribuição básica\n🧡 R$29,90 - Contribuição padrão\n🧡 R$34,90 - Contribuição generosa (mais enviada)\n🧡 R$49,90 - Contribuição abençoada\n\nSe não puder um desses, pode ser outro também. Fique à vontade 🧡",
    "d": 6
   },
