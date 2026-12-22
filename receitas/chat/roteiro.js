@@ -1,0 +1,723 @@
+const ROTEIRO={
+ "inicio": [
+  {
+   "t": "txt",
+   "v": "Oi! 🧡 Antes de te mostrar tudo, me passa o seu *WhatsApp*, com DDD? 📱\n\nÉ só para o caso de a página fechar ou a internet cair: aí o material vai por lá e você não perde nada.",
+   "d": 4
+  }
+ ],
+ "fone_ok": [
+  {
+   "t": "txt",
+   "v": "Anotado! 🧡",
+   "d": 2
+  },
+  {
+   "t": "wait",
+   "d": 2
+  }
+ ],
+ "fone_pula": [
+  {
+   "t": "txt",
+   "v": "Tudo bem, sem problema! 🧡",
+   "d": 2
+  },
+  {
+   "t": "wait",
+   "d": 2
+  }
+ ],
+ "abertura": [
+  {
+   "t": "txt",
+   "v": "Que bom que você chegou 🧡\nEu sou a *Dra. Fátima*, médica e nutricionista.",
+   "d": 4
+  },
+  {
+   "t": "wait",
+   "d": 4
+  },
+  {
+   "t": "txt",
+   "v": "Me diz uma coisa: há quanto tempo você come vendo os outros saborearem o que você \"não pode\"? 😔",
+   "d": 6
+  },
+  {
+   "t": "wait",
+   "d": 6
+  },
+  {
+   "t": "txt",
+   "v": "Pão quentinho. Bolo de vó. Sobremesa no domingo. 🍞🍰\n\nJuntei receitas *com muito menos açúcar* para você voltar a sentar à mesa com gosto, sem passar vontade.",
+   "d": 7
+  },
+  {
+   "t": "wait",
+   "d": 6
+  },
+  {
+   "t": "txt",
+   "v": "Olha o que vai chegar no seu celular 👇\n\n🍞 Pão quentinho sem açúcar na massa\n🍰 Bolos de vó\n🍮 A sobremesa de volta\n☕ Café, almoço, jantar e lanches\n🎄 A mesa de Natal completa",
+   "d": 7
+  },
+  {
+   "t": "wait",
+   "d": 6
+  },
+  {
+   "t": "txt",
+   "v": "E o melhor: *você recebe primeiro e contribui depois.* Combinado justo, né?\n\nPosso te mandar agora? 🧡",
+   "d": 5
+  }
+ ],
+ "abertura_f1": [
+  {
+   "t": "txt",
+   "v": "Ainda está por aí? 🧡 As receitas já estão separadas para você.\n\nPosso te mandar agora? 🧡",
+   "d": 2
+  }
+ ],
+ "abertura_f2": [
+  {
+   "t": "txt",
+   "v": "O pão de frigideira fica pronto em 10 minutos 🍞 Quer receber para fazer hoje?",
+   "d": 3
+  }
+ ],
+ "abertura_f3": [
+  {
+   "t": "txt",
+   "v": "Vou guardar o seu material mais um pouquinho 🧡 É só tocar em *Sim* que eu mando.",
+   "d": 2
+  }
+ ],
+ "insiste": [
+  {
+   "t": "txt",
+   "v": "É simples: eu mando tudo primeiro, você olha com calma e só depois contribui, se gostar 🧡\n\nPosso te mandar agora? 🧡",
+   "d": 3
+  }
+ ],
+ "duvida": [
+  {
+   "t": "txt",
+   "v": "São receitas em PDF, com ingrediente de supermercado e passo a passo ilustrado. Abre no próprio celular 📱\n\nPosso te mandar agora? 🧡",
+   "d": 4
+  }
+ ],
+ "preco": [
+  {
+   "t": "txt",
+   "v": "Você escolhe o valor 🧡 A maioria contribui com *R$ 34,90*, e só depois de receber.\n\nPosso te mandar agora? 🧡",
+   "d": 4
+  }
+ ],
+ "golpe": [
+  {
+   "t": "txt",
+   "v": "Pode ficar em paz: você *recebe primeiro*. Não precisa pagar nada antes de ver o material 🧡\n\nPosso te mandar agora? 🧡",
+   "d": 4
+  }
+ ],
+ "recusa": [
+  {
+   "t": "txt",
+   "v": "Tudo bem 🧡 Sem problema nenhum! Se mudar de ideia, é só me responder aqui que eu te mando as receitas.",
+   "d": 3
+  }
+ ],
+ "recusa_nada": [
+  {
+   "t": "txt",
+   "v": "Quando quiser, é só tocar no botão que eu mando 🧡",
+   "d": 3
+  }
+ ],
+ "fim_nao": [],
+ "entrega": [
+  {
+   "t": "txt",
+   "v": "Que alegria! 🎉 Vou te mandar *tudo agora*, antes de qualquer contribuição.",
+   "d": 5
+  },
+  {
+   "t": "wait",
+   "d": 3
+  },
+  {
+   "t": "txt",
+   "v": "São 9 materiais. Comece pelo *Comece Aqui* e depois vá no pão 🍞",
+   "d": 3
+  },
+  {
+   "t": "wait",
+   "d": 3
+  },
+  {
+   "t": "file",
+   "v": "https://track.nexustracker.online/f/fd2bd6e6f522f/00-comece-aqui-recado-da-dra-fatima.pdf",
+   "n": "00 COMECE AQUI - Recado da Dra. Fátima.pdf"
+  },
+  {
+   "t": "wait",
+   "d": 4
+  },
+  {
+   "t": "file",
+   "v": "https://track.nexustracker.online/f/fd2bd6e6f522f/01-pao-quentinho-sem-acucar-na-massa.pdf",
+   "n": "01 Pão Quentinho sem Açúcar na Massa.pdf"
+  },
+  {
+   "t": "wait",
+   "d": 4
+  },
+  {
+   "t": "file",
+   "v": "https://track.nexustracker.online/f/fd2bd6e6f522f/02-bolos-de-vo-com-muito-menos-acucar.pdf",
+   "n": "02 Bolos de Vó com Muito Menos Açúcar.pdf"
+  },
+  {
+   "t": "wait",
+   "d": 4
+  },
+  {
+   "t": "file",
+   "v": "https://track.nexustracker.online/f/fd2bd6e6f522f/03-a-sobremesa-voltou.pdf",
+   "n": "03 A Sobremesa Voltou.pdf"
+  },
+  {
+   "t": "wait",
+   "d": 4
+  },
+  {
+   "t": "file",
+   "v": "https://track.nexustracker.online/f/fd2bd6e6f522f/04-cafe-da-manha-de-dar-agua-na-boca.pdf",
+   "n": "04 Café da Manhã de Dar Água na Boca.pdf"
+  },
+  {
+   "t": "wait",
+   "d": 4
+  },
+  {
+   "t": "file",
+   "v": "https://track.nexustracker.online/f/fd2bd6e6f522f/05-almoco-de-domingo-sem-susto.pdf",
+   "n": "05 Almoço de Domingo sem Susto.pdf"
+  },
+  {
+   "t": "wait",
+   "d": 4
+  },
+  {
+   "t": "file",
+   "v": "https://track.nexustracker.online/f/fd2bd6e6f522f/06-jantar-gostoso-que-nao-pesa.pdf",
+   "n": "06 Jantar Gostoso que Não Pesa.pdf"
+  },
+  {
+   "t": "wait",
+   "d": 4
+  },
+  {
+   "t": "file",
+   "v": "https://track.nexustracker.online/f/fd2bd6e6f522f/07-bateu-a-fome-coma-isto.pdf",
+   "n": "07 Bateu a Fome - Coma Isto.pdf"
+  },
+  {
+   "t": "wait",
+   "d": 4
+  },
+  {
+   "t": "file",
+   "v": "https://track.nexustracker.online/f/fd2bd6e6f522f/08-sua-mesa-de-natal-completa.pdf",
+   "n": "08 Sua Mesa de Natal Completa.pdf"
+  },
+  {
+   "t": "wait",
+   "d": 4
+  },
+  {
+   "t": "txt",
+   "v": "Prontinho, está tudo com você 🎉\n\nImagina o cheiro de pão saindo do forno e você podendo pegar o seu pedaço... 🍞",
+   "d": 7
+  },
+  {
+   "t": "wait",
+   "d": 5
+  },
+  {
+   "t": "txt",
+   "v": "Agora conto com a sua palavra. Contribua com o valor que o seu coração mandar, para este projeto continuar de pé:\n\n🧡 R$24,90 - Contribuição básica\n🧡 R$29,90 - Contribuição padrão\n🧡 R$34,90 - Contribuição generosa (mais enviada)\n🧡 R$49,90 - Contribuição abençoada\n\nSe não puder um desses, pode ser outro também. Fique à vontade 🧡",
+   "d": 6
+  },
+  {
+   "t": "wait",
+   "d": 4
+  },
+  {
+   "t": "txt",
+   "v": "Gerei o seu Pix aqui embaixo 👇 É bem fácil:\n\n1️⃣ Toque no botão verde *Copiar código Pix*\n2️⃣ Abra o aplicativo do *seu banco*\n3️⃣ Toque em *Pix* e depois em *Pix Copia e Cola*\n4️⃣ Cole o código e confirme\n\nPode apagar o valor sugerido e escrever o que o seu coração mandar 🧡",
+   "d": 5
+  },
+  {
+   "t": "wait",
+   "d": 2
+  },
+  {
+   "t": "txt",
+   "v": "Se estiver com *outro celular* ou computador por perto, aponte a câmera do app do banco para este QR Code 👇",
+   "d": 3
+  },
+  {
+   "t": "qr",
+   "etapa": 1
+  },
+  {
+   "t": "wait",
+   "d": 3
+  },
+  {
+   "t": "txt",
+   "v": "Se for pagar por *este mesmo celular*, toque no botão verde abaixo para copiar 👇",
+   "d": 3
+  },
+  {
+   "t": "wait",
+   "d": 2
+  },
+  {
+   "t": "pixc",
+   "etapa": 1
+  },
+  {
+   "t": "wait",
+   "d": 3
+  }
+ ],
+ "entrega_f1": [
+  {
+   "t": "txt",
+   "v": "Já deu uma olhada? 😊 Começa pelo pão de frigideira: 10 minutos e a casa toda cheirando 🍞",
+   "d": 3
+  }
+ ],
+ "entrega_f2": [
+  {
+   "t": "txt",
+   "v": "Te entreguei tudo confiando em você 🧡 Se as receitas já te animaram, faz o seu Pix agora, leva um minutinho.",
+   "d": 3
+  },
+  {
+   "t": "wait",
+   "d": 2
+  },
+  {
+   "t": "pixc",
+   "etapa": 1
+  }
+ ],
+ "entrega_f3": [
+  {
+   "t": "txt",
+   "v": "Cada contribuição mantém este projeto de pé. Posso contar com a sua?",
+   "d": 3
+  },
+  {
+   "t": "wait",
+   "d": 2
+  },
+  {
+   "t": "pixc",
+   "etapa": 1
+  }
+ ],
+ "entrega_f4": [
+  {
+   "t": "txt",
+   "v": "Passando para lembrar, com carinho, da sua contribuição 🧡 O código está aqui 👇",
+   "d": 3
+  },
+  {
+   "t": "wait",
+   "d": 2
+  },
+  {
+   "t": "pixc",
+   "etapa": 1
+  }
+ ],
+ "entrega_f5": [
+  {
+   "t": "txt",
+   "v": "Tem um *presente* esperando por você assim que a contribuição cair 🎁",
+   "d": 3
+  },
+  {
+   "t": "wait",
+   "d": 2
+  },
+  {
+   "t": "pixc",
+   "etapa": 1
+  }
+ ],
+ "entrega_f6": [
+  {
+   "t": "txt",
+   "v": "Esta é a minha última mensagem sobre isso 🧡 Se puder contribuir, o código continua aí em cima. Bom apetite!",
+   "d": 2
+  }
+ ],
+ "entrega_promessa": [
+  {
+   "t": "txt",
+   "v": "Combinado! 🧡 Quando puder, é só voltar aqui. O código continua guardado.",
+   "d": 3
+  }
+ ],
+ "entrega_ok": [],
+ "entrega_japaguei": [
+  {
+   "t": "txt",
+   "v": "Muito obrigada, de coração! 🎉 Assim que o banco confirmar, o seu presente aparece aqui sozinho. Não precisa mandar comprovante.",
+   "d": 3
+  }
+ ],
+ "entrega_seguro": [
+  {
+   "t": "txt",
+   "v": "Pode confiar 🧡 Quem recebe é a *Fonts Nexus Ltda*, a empresa do nosso projeto. Se o seu banco mostrar outro nome, não confirme e me avise aqui.",
+   "d": 4
+  }
+ ],
+ "entrega_erro": [
+  {
+   "t": "txt",
+   "v": "Às vezes o banco atrapalha mesmo 😅 Toque em *Copiar código Pix* de novo e, no app do banco, escolha *Pix Copia e Cola* (não é chave Pix) 👇",
+   "d": 4
+  },
+  {
+   "t": "wait",
+   "d": 2
+  },
+  {
+   "t": "pixc",
+   "etapa": 1
+  }
+ ],
+ "entrega_duvida": [
+  {
+   "t": "txt",
+   "v": "É tudo por aqui mesmo 📲 Assim que o Pix cair, o seu presente aparece: *O Açúcar Escondido no seu Mercado*.",
+   "d": 4
+  }
+ ],
+ "pago": [
+  {
+   "t": "txt",
+   "v": "Que alegria, muito obrigada! 🧡 Aqui está o seu presente 🎁",
+   "d": 4
+  },
+  {
+   "t": "wait",
+   "d": 3
+  },
+  {
+   "t": "file",
+   "v": "https://track.nexustracker.online/f/fd2bd6e6f522f/presente-o-acucar-escondido-no-seu-mercado.pdf",
+   "n": "PRESENTE O Açúcar Escondido no seu Mercado.pdf"
+  },
+  {
+   "t": "wait",
+   "d": 8
+  },
+  {
+   "t": "txt",
+   "v": "E agora a pergunta de todo dia: \"o que eu vou comer hoje?\" 🤔",
+   "d": 4
+  },
+  {
+   "t": "wait",
+   "d": 4
+  }
+ ],
+ "kitlista": [
+  {
+   "t": "txt",
+   "v": "Deixei *30 dias já decididos*, com a lista do mercado. É abrir, olhar o dia e fazer. 📅\n\nJunto vão:\n✨ Leite condensado caseiro\n🥗 Saladas que matam a fome\n🍵 Chás e sucos\n📝 Seu diário de glicemia\n🎄 Panetone, rabanada e a ceia pronta\n\nVou mandar primeiro, e você contribui depois de ver. Posso?",
+   "d": 6
+  }
+ ],
+ "kit": [
+  {
+   "t": "txt",
+   "v": "Vai agora! 🎉",
+   "d": 3
+  },
+  {
+   "t": "wait",
+   "d": 3
+  },
+  {
+   "t": "file",
+   "v": "https://track.nexustracker.online/f/fd2bd6e6f522f/bonus-1-30-dias-de-cardapio-pronto.pdf",
+   "n": "BÔNUS 1 30 Dias de Cardápio Pronto.pdf"
+  },
+  {
+   "t": "wait",
+   "d": 4
+  },
+  {
+   "t": "file",
+   "v": "https://track.nexustracker.online/f/fd2bd6e6f522f/bonus-2-leite-condensado-caseiro-e-outros-segredos.pdf",
+   "n": "BÔNUS 2 Leite Condensado Caseiro e Outros Segredos.pdf"
+  },
+  {
+   "t": "wait",
+   "d": 4
+  },
+  {
+   "t": "file",
+   "v": "https://track.nexustracker.online/f/fd2bd6e6f522f/bonus-3-saladas-que-matam-a-fome.pdf",
+   "n": "BÔNUS 3 Saladas que Matam a Fome.pdf"
+  },
+  {
+   "t": "wait",
+   "d": 4
+  },
+  {
+   "t": "file",
+   "v": "https://track.nexustracker.online/f/fd2bd6e6f522f/bonus-4-chas-e-sucos-da-dra-fatima.pdf",
+   "n": "BÔNUS 4 Chás e Sucos da Dra. Fátima.pdf"
+  },
+  {
+   "t": "wait",
+   "d": 4
+  },
+  {
+   "t": "file",
+   "v": "https://track.nexustracker.online/f/fd2bd6e6f522f/bonus-5-meu-diario-de-glicemia.pdf",
+   "n": "BÔNUS 5 Meu Diário de Glicemia.pdf"
+  },
+  {
+   "t": "wait",
+   "d": 4
+  },
+  {
+   "t": "file",
+   "v": "https://track.nexustracker.online/f/fd2bd6e6f522f/bonus-de-natal-panetone-e-rabanada.pdf",
+   "n": "BÔNUS DE NATAL Panetone e Rabanada.pdf"
+  },
+  {
+   "t": "wait",
+   "d": 4
+  },
+  {
+   "t": "file",
+   "v": "https://track.nexustracker.online/f/fd2bd6e6f522f/bonus-de-natal-ceia-pronta-sem-correria.pdf",
+   "n": "BÔNUS DE NATAL Ceia Pronta sem Correria.pdf"
+  },
+  {
+   "t": "wait",
+   "d": 4
+  },
+  {
+   "t": "txt",
+   "v": "Se quiser e puder contribuir mais uma vez pelo bônus, você escolhe o valor:\n\n❤️ R$19,90\n🧡 R$24,90\n💚 R$29,90 (mais escolhido)\n💛 R$34,90\n💙 R$39,90 (contribuição generosa)\n\nO valor do código é só sugestão 🧡",
+   "d": 4
+  },
+  {
+   "t": "wait",
+   "d": 3
+  },
+  {
+   "t": "txt",
+   "v": "Gerei o seu Pix aqui embaixo 👇 É bem fácil:\n\n1️⃣ Toque no botão verde *Copiar código Pix*\n2️⃣ Abra o aplicativo do *seu banco*\n3️⃣ Toque em *Pix* e depois em *Pix Copia e Cola*\n4️⃣ Cole o código e confirme\n\nPode apagar o valor sugerido e escrever o que o seu coração mandar 🧡",
+   "d": 5
+  },
+  {
+   "t": "wait",
+   "d": 2
+  },
+  {
+   "t": "txt",
+   "v": "Se estiver com *outro celular* ou computador por perto, aponte a câmera do app do banco para este QR Code 👇",
+   "d": 3
+  },
+  {
+   "t": "qr",
+   "etapa": 2
+  },
+  {
+   "t": "wait",
+   "d": 3
+  },
+  {
+   "t": "txt",
+   "v": "Se for pagar por *este mesmo celular*, toque no botão verde abaixo para copiar 👇",
+   "d": 3
+  },
+  {
+   "t": "wait",
+   "d": 2
+  },
+  {
+   "t": "pixc",
+   "etapa": 2
+  },
+  {
+   "t": "wait",
+   "d": 3
+  }
+ ],
+ "kit_f1": [
+  {
+   "t": "txt",
+   "v": "Conseguiu ver o cardápio? 😊 Quando puder, o Pix do bônus está aqui em cima.",
+   "d": 3
+  }
+ ],
+ "kit_f2": [
+  {
+   "t": "txt",
+   "v": "Conto com você para o bônus 🧡 É rapidinho.",
+   "d": 3
+  },
+  {
+   "t": "wait",
+   "d": 2
+  },
+  {
+   "t": "pixc",
+   "etapa": 2
+  }
+ ],
+ "pago2": [
+  {
+   "t": "txt",
+   "v": "Muito obrigada, de coração! 🧡 Bom apetite, e me conte qual receita você fizer primeiro.",
+   "d": 3
+  }
+ ],
+ "pago2_f1": [
+  {
+   "t": "txt",
+   "v": "Passando só para lembrar da contribuição do bônus 🧡",
+   "d": 3
+  },
+  {
+   "t": "wait",
+   "d": 2
+  },
+  {
+   "t": "pixc",
+   "etapa": 2
+  }
+ ],
+ "fim_sem_upsell": [
+  {
+   "t": "txt",
+   "v": "Tudo bem! 🧡 Aproveite as suas receitas. Bom apetite!",
+   "d": 3
+  }
+ ],
+ "volta0": [
+  {
+   "t": "txt",
+   "v": "Oi de novo! 🧡 As receitas continuam separadas para você. Posso te mandar agora? 🧡",
+   "d": 2
+  }
+ ],
+ "volta": [
+  {
+   "t": "txt",
+   "v": "Oi de novo! 🧡 O seu Pix está aqui embaixo 👇",
+   "d": 2
+  },
+  {
+   "t": "txt",
+   "v": "Gerei o seu Pix aqui embaixo 👇 É bem fácil:\n\n1️⃣ Toque no botão verde *Copiar código Pix*\n2️⃣ Abra o aplicativo do *seu banco*\n3️⃣ Toque em *Pix* e depois em *Pix Copia e Cola*\n4️⃣ Cole o código e confirme\n\nPode apagar o valor sugerido e escrever o que o seu coração mandar 🧡",
+   "d": 5
+  },
+  {
+   "t": "wait",
+   "d": 2
+  },
+  {
+   "t": "txt",
+   "v": "Se estiver com *outro celular* ou computador por perto, aponte a câmera do app do banco para este QR Code 👇",
+   "d": 3
+  },
+  {
+   "t": "qr",
+   "etapa": 1
+  },
+  {
+   "t": "wait",
+   "d": 3
+  },
+  {
+   "t": "txt",
+   "v": "Se for pagar por *este mesmo celular*, toque no botão verde abaixo para copiar 👇",
+   "d": 3
+  },
+  {
+   "t": "wait",
+   "d": 2
+  },
+  {
+   "t": "pixc",
+   "etapa": 1
+  },
+  {
+   "t": "wait",
+   "d": 3
+  }
+ ],
+ "volta2": [
+  {
+   "t": "txt",
+   "v": "Oi de novo! 🧡 O código está aqui embaixo 👇",
+   "d": 2
+  },
+  {
+   "t": "txt",
+   "v": "Gerei o seu Pix aqui embaixo 👇 É bem fácil:\n\n1️⃣ Toque no botão verde *Copiar código Pix*\n2️⃣ Abra o aplicativo do *seu banco*\n3️⃣ Toque em *Pix* e depois em *Pix Copia e Cola*\n4️⃣ Cole o código e confirme\n\nPode apagar o valor sugerido e escrever o que o seu coração mandar 🧡",
+   "d": 5
+  },
+  {
+   "t": "wait",
+   "d": 2
+  },
+  {
+   "t": "txt",
+   "v": "Se estiver com *outro celular* ou computador por perto, aponte a câmera do app do banco para este QR Code 👇",
+   "d": 3
+  },
+  {
+   "t": "qr",
+   "etapa": 2
+  },
+  {
+   "t": "wait",
+   "d": 3
+  },
+  {
+   "t": "txt",
+   "v": "Se for pagar por *este mesmo celular*, toque no botão verde abaixo para copiar 👇",
+   "d": 3
+  },
+  {
+   "t": "wait",
+   "d": 2
+  },
+  {
+   "t": "pixc",
+   "etapa": 2
+  },
+  {
+   "t": "wait",
+   "d": 3
+  }
+ ]
+};
+const SEGUE={"abertura": [[360, "abertura_f1"], [540, "abertura_f2"], [1260, "abertura_f3"]], "entrega": [[3600, "entrega_f1"], [14400, "entrega_f2"], [36000, "entrega_f3"], [79200, "entrega_f4"], [165600, "entrega_f5"], [208800, "entrega_f6"]], "pago": [[1, "kitlista"]], "kitlista": [[7200, "kit"]], "kit": [[7200, "kit_f1"], [18000, "kit_f2"]], "pago2": [[18000, "pago2_f1"]]};
