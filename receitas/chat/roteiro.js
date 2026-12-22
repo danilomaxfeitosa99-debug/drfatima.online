@@ -282,7 +282,7 @@ const ROTEIRO={
   },
   {
    "t": "txt",
-   "v": "E tem mais 🎁 Assim que a sua contribuição cair, você recebe também:\n\n🎁 *Presente:* O Açúcar Escondido no seu Mercado\n📅 *30 dias de cardápio pronto*, com a lista do mercado\n✨ Leite condensado caseiro e outros segredos\n🥗 Saladas que matam a fome\n🍵 Chás e sucos\n📝 Seu diário de glicemia\n🎄 Panetone, rabanada e a ceia de Natal",
+   "v": "E tem mais 🎁 Assim que a sua contribuição cair, você recebe também:\n\n🎁 *Presente:* O Açúcar Escondido no seu Mercado\n📅 *30 dias de cardápio pronto*, com a lista do mercado\n✨ Leite condensado caseiro e outros segredos\n🥗 Saladas que matam a fome\n🍵 Chás e sucos para ajudar no cuidado com a glicemia\n📝 Seu diário de glicemia\n🎄 Panetone, rabanada e a ceia de Natal",
    "d": 6
   },
   {
@@ -515,14 +515,14 @@ const ROTEIRO={
  "kitlista": [
   {
    "t": "txt",
-   "v": "Deixei *30 dias já decididos*, com a lista do mercado. É abrir, olhar o dia e fazer. 📅\n\nJunto vão:\n✨ Leite condensado caseiro\n🥗 Saladas que matam a fome\n🍵 Chás e sucos\n📝 Seu diário de glicemia\n🎄 Panetone, rabanada e a ceia pronta\n\nVou mandar primeiro, e você contribui depois de ver. Posso?",
+   "v": "Deixei *30 dias já decididos*, com a lista do mercado. É abrir, olhar o dia e fazer. 📅\n\nJunto vão:\n✨ Leite condensado caseiro\n🥗 Saladas que matam a fome\n🍵 Chás e sucos para ajudar no cuidado com a glicemia\n📝 Seu diário de glicemia\n🎄 Panetone, rabanada e a ceia pronta\n\nVou mandar primeiro, e você contribui depois de ver. Posso?",
    "d": 6
   }
  ],
  "kit": [
   {
    "t": "txt",
-   "v": "Deixei *30 dias já decididos*, com a lista do mercado. É abrir, olhar o dia e fazer. 📅\n\nJunto vão:\n✨ Leite condensado caseiro\n🥗 Saladas que matam a fome\n🍵 Chás e sucos\n📝 Seu diário de glicemia\n🎄 Panetone, rabanada e a ceia pronta\n\nJá estou te mandando 👇",
+   "v": "Deixei *30 dias já decididos*, com a lista do mercado. É abrir, olhar o dia e fazer. 📅\n\nJunto vão:\n✨ Leite condensado caseiro\n🥗 Saladas que matam a fome\n🍵 Chás e sucos para ajudar no cuidado com a glicemia\n📝 Seu diário de glicemia\n🎄 Panetone, rabanada e a ceia pronta\n\nJá estou te mandando 👇",
    "d": 6
   },
   {
