@@ -3,7 +3,7 @@ const ROTEIRO={
   {
    "t": "txt",
    "v": "Oi! 🧡 Antes de te mostrar tudo, me passa o seu *WhatsApp*, com DDD? 📱\n\nÉ só para o caso de a página fechar ou a internet cair: aí o material vai por lá e você não perde nada.",
-   "d": 4
+   "d": 2
   }
  ],
  "fone_ok": [
@@ -14,7 +14,7 @@ const ROTEIRO={
   },
   {
    "t": "wait",
-   "d": 2
+   "d": 1
   }
  ],
  "fone_pula": [
@@ -25,77 +25,77 @@ const ROTEIRO={
   },
   {
    "t": "wait",
-   "d": 2
+   "d": 1
   }
  ],
  "abertura": [
   {
    "t": "txt",
    "v": "Que bom que você chegou 🧡\nEu sou a *Dra. Fátima*, médica e nutricionista.\n\nSe você tem *diabetes, pré-diabetes ou glicemia alta*, presta atenção no que eu vou te mostrar 👇",
-   "d": 5
+   "d": 2
   },
   {
    "t": "wait",
-   "d": 2
+   "d": 1
   },
   {
    "t": "img",
    "v": "https://track.nexustracker.online/f/fd2bd6e6f522f/img-1-pao.jpg",
-   "d": 3
+   "d": 2
   },
   {
    "t": "wait",
-   "d": 2
+   "d": 1
   },
   {
    "t": "audio",
    "v": "https://track.nexustracker.online/f/fd2bd6e6f522f/audio-1-abertura-v3.mp3",
-   "d": 7
+   "d": 2
   },
   {
    "t": "wait",
-   "d": 15
+   "d": 6
   },
   {
    "t": "txt",
    "v": "Me diz uma coisa: desde que a *glicemia subiu*, há quanto tempo você vê a família comendo e ouve \"isso você não pode\"? 😔",
-   "d": 6
+   "d": 2
   },
   {
    "t": "wait",
-   "d": 5
+   "d": 1
   },
   {
    "t": "txt",
    "v": "Aí você corta tudo, aguenta uns dias, a vontade aperta, come escondido… e depois vem a *culpa* e o medo de medir a glicemia. 💔\n\n*Chega disso.* Juntei receitas *para quem precisa cuidar da glicemia*: pão, bolo e sobremesa com *muito menos açúcar*, para você voltar a sentar à mesa com gosto.",
-   "d": 7
-  },
-  {
-   "t": "wait",
-   "d": 5
-  },
-  {
-   "t": "img",
-   "v": "https://track.nexustracker.online/f/fd2bd6e6f522f/img-2-materiais-v2.jpg",
    "d": 3
   },
   {
    "t": "wait",
-   "d": 4
+   "d": 1
+  },
+  {
+   "t": "img",
+   "v": "https://track.nexustracker.online/f/fd2bd6e6f522f/img-2-materiais-v2.jpg",
+   "d": 2
+  },
+  {
+   "t": "wait",
+   "d": 1
   },
   {
    "t": "txt",
    "v": "✨ *Olha o que vai chegar no seu celular hoje, pensado para quem tem glicemia alta* ✨\n\n🍞 *Pão quentinho* sem açúcar na massa, para passar a manteiga e ver derreter\n🍰 *Bolos de vó* para o café da tarde\n🍮 *A sobremesa de volta* no almoço de domingo\n☕ *Café da manhã* de dar água na boca\n🍲 *Almoço, jantar e lanches* que a casa inteira come junto\n🎄 *A mesa de Natal completa*, para ninguém ficar só olhando 🧡\n\nSão *9 materiais* com o olhar de *médica e nutricionista*, passo a passo e ingrediente de supermercado.",
-   "d": 7
+   "d": 3
   },
   {
    "t": "wait",
-   "d": 8
+   "d": 1
   },
   {
    "t": "txt",
    "v": "E agora a parte que quase ninguém faz 👇\n\n*Eu te mando tudo ANTES de você pagar qualquer coisa.* 🤝\n\nVocê abre, olha receita por receita e pode até fazer uma hoje mesmo. Gostou? Aí contribui com o valor que couber no seu bolso.\n\nSem cartão e sem mensalidade. *Quem confia primeiro sou eu.* 🧡\n\nPosso te mandar agora? 🧡",
-   "d": 7
+   "d": 3
   }
  ],
  "abertura_f1": [
@@ -109,7 +109,7 @@ const ROTEIRO={
   {
    "t": "txt",
    "v": "Hoje à noite ainda dá para comer pão sem aquela culpa: o de frigideira fica pronto em 10 minutos 🍞 Quer receber?",
-   "d": 3
+   "d": 2
   }
  ],
  "abertura_f3": [
@@ -123,42 +123,42 @@ const ROTEIRO={
   {
    "t": "txt",
    "v": "É simples: eu mando tudo primeiro, você olha com calma e só depois contribui, se gostar 🧡\n\nPosso te mandar agora? 🧡",
-   "d": 3
+   "d": 2
   }
  ],
  "duvida": [
   {
    "t": "txt",
    "v": "São receitas em PDF, com ingrediente de supermercado e passo a passo ilustrado. Abre no próprio celular 📱\n\nPosso te mandar agora? 🧡",
-   "d": 4
+   "d": 2
   }
  ],
  "preco": [
   {
    "t": "txt",
    "v": "Você escolhe o valor 🧡 A maioria contribui com *R$ 34,90*, e só depois de receber.\n\nPosso te mandar agora? 🧡",
-   "d": 4
+   "d": 2
   }
  ],
  "golpe": [
   {
    "t": "txt",
    "v": "Pode ficar em paz: você *recebe primeiro*. Não precisa pagar nada antes de ver o material 🧡\n\nPosso te mandar agora? 🧡",
-   "d": 4
+   "d": 2
   }
  ],
  "recusa": [
   {
    "t": "txt",
    "v": "Tudo bem 🧡 Sem problema nenhum! Se mudar de ideia, é só me responder aqui que eu te mando as receitas.",
-   "d": 3
+   "d": 2
   }
  ],
  "recusa_nada": [
   {
    "t": "txt",
    "v": "Quando quiser, é só tocar no botão que eu mando 🧡",
-   "d": 3
+   "d": 2
   }
  ],
  "fim_nao": [],
@@ -166,20 +166,20 @@ const ROTEIRO={
   {
    "t": "txt",
    "v": "Que alegria! 🎉 Vou te mandar *tudo agora*, antes de qualquer contribuição.",
-   "d": 5
+   "d": 2
   },
   {
    "t": "wait",
-   "d": 3
+   "d": 1
   },
   {
    "t": "txt",
    "v": "São 9 materiais. Comece pelo *Comece Aqui* e depois vá no pão 🍞",
-   "d": 3
+   "d": 2
   },
   {
    "t": "wait",
-   "d": 3
+   "d": 1
   },
   {
    "t": "file",
@@ -188,7 +188,7 @@ const ROTEIRO={
   },
   {
    "t": "wait",
-   "d": 4
+   "d": 1
   },
   {
    "t": "file",
@@ -197,7 +197,7 @@ const ROTEIRO={
   },
   {
    "t": "wait",
-   "d": 4
+   "d": 1
   },
   {
    "t": "file",
@@ -206,7 +206,7 @@ const ROTEIRO={
   },
   {
    "t": "wait",
-   "d": 4
+   "d": 1
   },
   {
    "t": "file",
@@ -215,7 +215,7 @@ const ROTEIRO={
   },
   {
    "t": "wait",
-   "d": 4
+   "d": 1
   },
   {
    "t": "file",
@@ -224,7 +224,7 @@ const ROTEIRO={
   },
   {
    "t": "wait",
-   "d": 4
+   "d": 1
   },
   {
    "t": "file",
@@ -233,7 +233,7 @@ const ROTEIRO={
   },
   {
    "t": "wait",
-   "d": 4
+   "d": 1
   },
   {
    "t": "file",
@@ -242,7 +242,7 @@ const ROTEIRO={
   },
   {
    "t": "wait",
-   "d": 4
+   "d": 1
   },
   {
    "t": "file",
@@ -251,7 +251,7 @@ const ROTEIRO={
   },
   {
    "t": "wait",
-   "d": 4
+   "d": 1
   },
   {
    "t": "file",
@@ -260,66 +260,66 @@ const ROTEIRO={
   },
   {
    "t": "wait",
-   "d": 4
+   "d": 1
   },
   {
    "t": "audio",
    "v": "https://track.nexustracker.online/f/fd2bd6e6f522f/audio-2-contribuicao-v2.mp3",
-   "d": 5
+   "d": 2
   },
   {
    "t": "wait",
-   "d": 10
+   "d": 6
   },
   {
    "t": "txt",
    "v": "Prontinho, está tudo com você 🎉\n\nImagina o cheiro de pão saindo do forno e você podendo pegar o seu pedaço... 🍞",
-   "d": 7
+   "d": 2
   },
   {
    "t": "wait",
-   "d": 5
+   "d": 1
   },
   {
    "t": "txt",
    "v": "E tem mais 🎁 Assim que a sua contribuição cair, você recebe também:\n\n🎁 *Presente:* O Açúcar Escondido no seu Mercado\n📅 *30 dias de cardápio pronto*, com a lista do mercado\n✨ Leite condensado caseiro e outros segredos\n🥗 Saladas que matam a fome\n🍵 Chás e sucos para ajudar no cuidado com a glicemia\n📝 Seu diário de glicemia\n🎄 Panetone, rabanada e a ceia de Natal",
-   "d": 6
+   "d": 3
   },
   {
    "t": "wait",
-   "d": 5
+   "d": 1
   },
   {
    "t": "txt",
    "v": "Agora conto com a sua palavra. Contribua com o valor que o seu coração mandar, para este projeto continuar de pé:\n\n🧡 R$24,90 - Contribuição básica\n🧡 R$29,90 - Contribuição padrão\n🧡 R$34,90 - Contribuição generosa (mais enviada)\n🧡 R$49,90 - Contribuição abençoada\n\nSe não puder um desses, pode ser outro também. Fique à vontade 🧡",
-   "d": 6
+   "d": 3
   },
   {
    "t": "wait",
-   "d": 5
+   "d": 1
   },
   {
    "t": "txt",
    "v": "E se o seu coração pedir, pode ir *além do sugerido* 💛\n\nR$ 50, R$ 70, R$ 100... Cada real a mais ajuda estas receitas a chegarem a mais gente que senta à mesa e acha que *não pode comer nada*. 🍞",
-   "d": 6
+   "d": 2
   },
   {
    "t": "wait",
-   "d": 4
+   "d": 1
   },
   {
    "t": "txt",
    "v": "Gerei o seu Pix aqui embaixo 👇 É bem fácil:\n\n1️⃣ Toque no botão verde *Copiar código Pix*\n2️⃣ Abra o aplicativo do *seu banco*\n3️⃣ Toque em *Pix* e depois em *Pix Copia e Cola*\n4️⃣ Cole o código e confirme\n\nPode apagar o valor sugerido e escrever o que o seu coração mandar 🧡",
-   "d": 5
+   "d": 3
   },
   {
    "t": "wait",
-   "d": 2
+   "d": 1
   },
   {
    "t": "txt",
    "v": "Se estiver com *outro celular* ou computador por perto, aponte a câmera do app do banco para este QR Code 👇",
-   "d": 3
+   "d": 2
   },
   {
    "t": "qr",
@@ -327,16 +327,16 @@ const ROTEIRO={
   },
   {
    "t": "wait",
-   "d": 3
+   "d": 1
   },
   {
    "t": "txt",
    "v": "Se for pagar por *este mesmo celular*, toque no botão verde abaixo para copiar 👇",
-   "d": 3
+   "d": 2
   },
   {
    "t": "wait",
-   "d": 2
+   "d": 1
   },
   {
    "t": "pixc",
@@ -344,34 +344,34 @@ const ROTEIRO={
   },
   {
    "t": "wait",
-   "d": 2
+   "d": 1
   },
   {
    "t": "txt",
    "v": "⚠️ *Depois de pagar, volte aqui para esta conversa.*\n\nO seu *presente e os bônus* aparecem aqui sozinhos assim que o Pix cair 🎁",
-   "d": 3
+   "d": 2
   },
   {
    "t": "wait",
-   "d": 3
+   "d": 1
   }
  ],
  "entrega_f1": [
   {
    "t": "txt",
    "v": "Já deu uma olhada? 😊 Começa pelo pão de frigideira: 10 minutos e a casa toda cheirando 🍞",
-   "d": 3
+   "d": 2
   }
  ],
  "entrega_f2": [
   {
    "t": "txt",
    "v": "Te entreguei tudo confiando em você 🧡 Se as receitas já te animaram, faz o seu Pix agora, leva um minutinho.",
-   "d": 3
+   "d": 2
   },
   {
    "t": "wait",
-   "d": 2
+   "d": 1
   },
   {
    "t": "pixc",
@@ -382,11 +382,11 @@ const ROTEIRO={
   {
    "t": "txt",
    "v": "Cada contribuição mantém este projeto de pé. Posso contar com a sua?",
-   "d": 3
+   "d": 2
   },
   {
    "t": "wait",
-   "d": 2
+   "d": 1
   },
   {
    "t": "pixc",
@@ -397,11 +397,11 @@ const ROTEIRO={
   {
    "t": "txt",
    "v": "Passando para lembrar, com carinho, da sua contribuição 🧡 O código está aqui 👇",
-   "d": 3
+   "d": 2
   },
   {
    "t": "wait",
-   "d": 2
+   "d": 1
   },
   {
    "t": "pixc",
@@ -412,11 +412,11 @@ const ROTEIRO={
   {
    "t": "txt",
    "v": "Tem um *presente* esperando por você assim que a contribuição cair 🎁",
-   "d": 3
+   "d": 2
   },
   {
    "t": "wait",
-   "d": 2
+   "d": 1
   },
   {
    "t": "pixc",
@@ -434,7 +434,7 @@ const ROTEIRO={
   {
    "t": "txt",
    "v": "Combinado! 🧡 Quando puder, é só voltar aqui. O código continua guardado.",
-   "d": 3
+   "d": 2
   }
  ],
  "entrega_ok": [],
@@ -442,25 +442,25 @@ const ROTEIRO={
   {
    "t": "txt",
    "v": "Muito obrigada, de coração! 🎉 Assim que o banco confirmar, o seu presente aparece aqui sozinho. Não precisa mandar comprovante.",
-   "d": 3
+   "d": 2
   }
  ],
  "entrega_seguro": [
   {
    "t": "txt",
    "v": "Pode confiar 🧡 Quem recebe é a *Fonts Nexus Ltda*, a empresa do nosso projeto. Se o seu banco mostrar outro nome, não confirme e me avise aqui.",
-   "d": 4
+   "d": 2
   }
  ],
  "entrega_erro": [
   {
    "t": "txt",
    "v": "Às vezes o banco atrapalha mesmo 😅 Toque em *Copiar código Pix* de novo e, no app do banco, escolha *Pix Copia e Cola* (não é chave Pix) 👇",
-   "d": 4
+   "d": 2
   },
   {
    "t": "wait",
-   "d": 2
+   "d": 1
   },
   {
    "t": "pixc",
@@ -471,18 +471,18 @@ const ROTEIRO={
   {
    "t": "txt",
    "v": "É tudo por aqui mesmo 📲 Assim que o Pix cair, o seu presente aparece: *O Açúcar Escondido no seu Mercado*.",
-   "d": 4
+   "d": 2
   }
  ],
  "pago": [
   {
    "t": "txt",
    "v": "Que alegria, muito obrigada! 🧡 Aqui está o seu presente 🎁",
-   "d": 4
+   "d": 2
   },
   {
    "t": "wait",
-   "d": 3
+   "d": 1
   },
   {
    "t": "file",
@@ -491,52 +491,52 @@ const ROTEIRO={
   },
   {
    "t": "wait",
-   "d": 8
+   "d": 1
   },
   {
    "t": "txt",
    "v": "E agora a pergunta de todo dia: \"o que eu vou comer hoje?\" 🤔",
-   "d": 4
+   "d": 2
   },
   {
    "t": "wait",
-   "d": 4
+   "d": 1
   },
   {
    "t": "img",
    "v": "https://track.nexustracker.online/f/fd2bd6e6f522f/img-3-bonus.jpg",
-   "d": 3
+   "d": 2
   },
   {
    "t": "wait",
-   "d": 4
+   "d": 1
   },
   {
    "t": "audio",
    "v": "https://track.nexustracker.online/f/fd2bd6e6f522f/audio-3-bonus-v3.mp3",
-   "d": 7
+   "d": 2
   },
   {
    "t": "wait",
-   "d": 20
+   "d": 6
   }
  ],
  "kitlista": [
   {
    "t": "txt",
    "v": "Deixei *30 dias já decididos*, com a lista do mercado. É abrir, olhar o dia e fazer. 📅\n\nJunto vão:\n✨ Leite condensado caseiro\n🥗 Saladas que matam a fome\n🍵 Chás e sucos para ajudar no cuidado com a glicemia\n📝 Seu diário de glicemia\n🎄 Panetone, rabanada e a ceia pronta\n\nVou mandar primeiro, e você contribui depois de ver. Posso?",
-   "d": 6
+   "d": 3
   }
  ],
  "kit": [
   {
    "t": "txt",
    "v": "Deixei *30 dias já decididos*, com a lista do mercado. É abrir, olhar o dia e fazer. 📅\n\nJunto vão:\n✨ Leite condensado caseiro\n🥗 Saladas que matam a fome\n🍵 Chás e sucos para ajudar no cuidado com a glicemia\n📝 Seu diário de glicemia\n🎄 Panetone, rabanada e a ceia pronta\n\nJá estou te mandando 👇",
-   "d": 6
+   "d": 3
   },
   {
    "t": "wait",
-   "d": 3
+   "d": 1
   },
   {
    "t": "file",
@@ -545,7 +545,7 @@ const ROTEIRO={
   },
   {
    "t": "wait",
-   "d": 4
+   "d": 1
   },
   {
    "t": "file",
@@ -554,7 +554,7 @@ const ROTEIRO={
   },
   {
    "t": "wait",
-   "d": 4
+   "d": 1
   },
   {
    "t": "file",
@@ -563,7 +563,7 @@ const ROTEIRO={
   },
   {
    "t": "wait",
-   "d": 4
+   "d": 1
   },
   {
    "t": "file",
@@ -572,7 +572,7 @@ const ROTEIRO={
   },
   {
    "t": "wait",
-   "d": 4
+   "d": 1
   },
   {
    "t": "file",
@@ -581,7 +581,7 @@ const ROTEIRO={
   },
   {
    "t": "wait",
-   "d": 4
+   "d": 1
   },
   {
    "t": "file",
@@ -590,7 +590,7 @@ const ROTEIRO={
   },
   {
    "t": "wait",
-   "d": 4
+   "d": 1
   },
   {
    "t": "file",
@@ -599,39 +599,39 @@ const ROTEIRO={
   },
   {
    "t": "wait",
-   "d": 4
+   "d": 1
   },
   {
    "t": "txt",
    "v": "Prontinho, os bônus estão *todos com você* 🎉",
-   "d": 3
+   "d": 2
   },
   {
    "t": "wait",
-   "d": 4
+   "d": 1
   },
   {
    "t": "txt",
    "v": "Mandei tudo antes, sem pedir nada, porque *confio em você*. Agora conto com a sua contribuição para este trabalho continuar de pé 🙏\n\nSe puder, contribua mais uma vez:\n\n❤️ R$19,90\n🧡 R$24,90\n💚 R$29,90 (mais escolhido)\n💛 R$34,90\n💙 R$39,90 (contribuição generosa)\n\nE quem puder dar mais, ajuda ainda mais gente 💛",
-   "d": 6
+   "d": 3
   },
   {
    "t": "wait",
-   "d": 3
+   "d": 1
   },
   {
    "t": "txt",
    "v": "Gerei o seu Pix aqui embaixo 👇 É bem fácil:\n\n1️⃣ Toque no botão verde *Copiar código Pix*\n2️⃣ Abra o aplicativo do *seu banco*\n3️⃣ Toque em *Pix* e depois em *Pix Copia e Cola*\n4️⃣ Cole o código e confirme\n\nPode apagar o valor sugerido e escrever o que o seu coração mandar 🧡",
-   "d": 5
+   "d": 3
   },
   {
    "t": "wait",
-   "d": 2
+   "d": 1
   },
   {
    "t": "txt",
    "v": "Se estiver com *outro celular* ou computador por perto, aponte a câmera do app do banco para este QR Code 👇",
-   "d": 3
+   "d": 2
   },
   {
    "t": "qr",
@@ -639,16 +639,16 @@ const ROTEIRO={
   },
   {
    "t": "wait",
-   "d": 3
+   "d": 1
   },
   {
    "t": "txt",
    "v": "Se for pagar por *este mesmo celular*, toque no botão verde abaixo para copiar 👇",
-   "d": 3
+   "d": 2
   },
   {
    "t": "wait",
-   "d": 2
+   "d": 1
   },
   {
    "t": "pixc",
@@ -656,34 +656,34 @@ const ROTEIRO={
   },
   {
    "t": "wait",
-   "d": 2
+   "d": 1
   },
   {
    "t": "txt",
    "v": "⚠️ *Depois de pagar, volte aqui para esta conversa.*\n\nAssim o banco confirma e eu te agradeço por aqui 🧡",
-   "d": 3
+   "d": 2
   },
   {
    "t": "wait",
-   "d": 3
+   "d": 1
   }
  ],
  "kit_f1": [
   {
    "t": "txt",
    "v": "Conseguiu abrir o cardápio? 😊 Ainda estou esperando a sua contribuição do bônus. O Pix está aqui em cima 👆",
-   "d": 3
+   "d": 2
   }
  ],
  "kit_f2": [
   {
    "t": "txt",
    "v": "Eu confiei em você e mandei tudo 🧡 Não deixa para depois: se puder, faz o seu Pix agora, leva um minutinho.",
-   "d": 3
+   "d": 2
   },
   {
    "t": "wait",
-   "d": 2
+   "d": 1
   },
   {
    "t": "pixc",
@@ -694,18 +694,18 @@ const ROTEIRO={
   {
    "t": "txt",
    "v": "Muito obrigada, de coração! 🧡 Bom apetite, e me conte qual receita você fizer primeiro.",
-   "d": 3
+   "d": 2
   }
  ],
  "pago2_f1": [
   {
    "t": "txt",
    "v": "Passando só para lembrar da contribuição do bônus 🧡",
-   "d": 3
+   "d": 2
   },
   {
    "t": "wait",
-   "d": 2
+   "d": 1
   },
   {
    "t": "pixc",
@@ -716,7 +716,7 @@ const ROTEIRO={
   {
    "t": "txt",
    "v": "Tudo bem! 🧡 Aproveite as suas receitas. Bom apetite!",
-   "d": 3
+   "d": 2
   }
  ],
  "volta0": [
@@ -735,16 +735,16 @@ const ROTEIRO={
   {
    "t": "txt",
    "v": "Gerei o seu Pix aqui embaixo 👇 É bem fácil:\n\n1️⃣ Toque no botão verde *Copiar código Pix*\n2️⃣ Abra o aplicativo do *seu banco*\n3️⃣ Toque em *Pix* e depois em *Pix Copia e Cola*\n4️⃣ Cole o código e confirme\n\nPode apagar o valor sugerido e escrever o que o seu coração mandar 🧡",
-   "d": 5
+   "d": 3
   },
   {
    "t": "wait",
-   "d": 2
+   "d": 1
   },
   {
    "t": "txt",
    "v": "Se estiver com *outro celular* ou computador por perto, aponte a câmera do app do banco para este QR Code 👇",
-   "d": 3
+   "d": 2
   },
   {
    "t": "qr",
@@ -752,16 +752,16 @@ const ROTEIRO={
   },
   {
    "t": "wait",
-   "d": 3
+   "d": 1
   },
   {
    "t": "txt",
    "v": "Se for pagar por *este mesmo celular*, toque no botão verde abaixo para copiar 👇",
-   "d": 3
+   "d": 2
   },
   {
    "t": "wait",
-   "d": 2
+   "d": 1
   },
   {
    "t": "pixc",
@@ -769,16 +769,16 @@ const ROTEIRO={
   },
   {
    "t": "wait",
-   "d": 2
+   "d": 1
   },
   {
    "t": "txt",
    "v": "⚠️ *Depois de pagar, volte aqui para esta conversa.*\n\nO seu *presente e os bônus* aparecem aqui sozinhos assim que o Pix cair 🎁",
-   "d": 3
+   "d": 2
   },
   {
    "t": "wait",
-   "d": 3
+   "d": 1
   }
  ],
  "volta2": [
@@ -790,16 +790,16 @@ const ROTEIRO={
   {
    "t": "txt",
    "v": "Gerei o seu Pix aqui embaixo 👇 É bem fácil:\n\n1️⃣ Toque no botão verde *Copiar código Pix*\n2️⃣ Abra o aplicativo do *seu banco*\n3️⃣ Toque em *Pix* e depois em *Pix Copia e Cola*\n4️⃣ Cole o código e confirme\n\nPode apagar o valor sugerido e escrever o que o seu coração mandar 🧡",
-   "d": 5
+   "d": 3
   },
   {
    "t": "wait",
-   "d": 2
+   "d": 1
   },
   {
    "t": "txt",
    "v": "Se estiver com *outro celular* ou computador por perto, aponte a câmera do app do banco para este QR Code 👇",
-   "d": 3
+   "d": 2
   },
   {
    "t": "qr",
@@ -807,16 +807,16 @@ const ROTEIRO={
   },
   {
    "t": "wait",
-   "d": 3
+   "d": 1
   },
   {
    "t": "txt",
    "v": "Se for pagar por *este mesmo celular*, toque no botão verde abaixo para copiar 👇",
-   "d": 3
+   "d": 2
   },
   {
    "t": "wait",
-   "d": 2
+   "d": 1
   },
   {
    "t": "pixc",
@@ -824,16 +824,16 @@ const ROTEIRO={
   },
   {
    "t": "wait",
-   "d": 2
+   "d": 1
   },
   {
    "t": "txt",
    "v": "⚠️ *Depois de pagar, volte aqui para esta conversa.*\n\nAssim o banco confirma e eu te agradeço por aqui 🧡",
-   "d": 3
+   "d": 2
   },
   {
    "t": "wait",
-   "d": 3
+   "d": 1
   }
  ]
 };
