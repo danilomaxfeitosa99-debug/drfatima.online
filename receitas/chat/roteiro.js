@@ -344,6 +344,15 @@ const ROTEIRO={
   },
   {
    "t": "wait",
+   "d": 2
+  },
+  {
+   "t": "txt",
+   "v": "⚠️ *Depois de pagar, volte aqui para esta conversa.*\n\nO seu *presente e os bônus* aparecem aqui sozinhos assim que o Pix cair 🎁",
+   "d": 3
+  },
+  {
+   "t": "wait",
    "d": 3
   }
  ],
@@ -647,6 +656,15 @@ const ROTEIRO={
   },
   {
    "t": "wait",
+   "d": 2
+  },
+  {
+   "t": "txt",
+   "v": "⚠️ *Depois de pagar, volte aqui para esta conversa.*\n\nAssim o banco confirma e eu te agradeço por aqui 🧡",
+   "d": 3
+  },
+  {
+   "t": "wait",
    "d": 3
   }
  ],
@@ -751,6 +769,15 @@ const ROTEIRO={
   },
   {
    "t": "wait",
+   "d": 2
+  },
+  {
+   "t": "txt",
+   "v": "⚠️ *Depois de pagar, volte aqui para esta conversa.*\n\nO seu *presente e os bônus* aparecem aqui sozinhos assim que o Pix cair 🎁",
+   "d": 3
+  },
+  {
+   "t": "wait",
    "d": 3
   }
  ],
@@ -794,6 +821,15 @@ const ROTEIRO={
   {
    "t": "pixc",
    "etapa": 2
+  },
+  {
+   "t": "wait",
+   "d": 2
+  },
+  {
+   "t": "txt",
+   "v": "⚠️ *Depois de pagar, volte aqui para esta conversa.*\n\nAssim o banco confirma e eu te agradeço por aqui 🧡",
+   "d": 3
   },
   {
    "t": "wait",
