@@ -468,8 +468,8 @@ const ROTEIRO={
  "kit": [
   {
    "t": "txt",
-   "v": "Vai agora! 🎉",
-   "d": 3
+   "v": "Deixei *30 dias já decididos*, com a lista do mercado. É abrir, olhar o dia e fazer. 📅\n\nJunto vão:\n✨ Leite condensado caseiro\n🥗 Saladas que matam a fome\n🍵 Chás e sucos\n📝 Seu diário de glicemia\n🎄 Panetone, rabanada e a ceia pronta\n\nJá estou te mandando 👇",
+   "d": 6
   },
   {
    "t": "wait",
@@ -540,8 +540,17 @@ const ROTEIRO={
   },
   {
    "t": "txt",
-   "v": "Se quiser e puder contribuir mais uma vez pelo bônus, você escolhe o valor:\n\n❤️ R$19,90\n🧡 R$24,90\n💚 R$29,90 (mais escolhido)\n💛 R$34,90\n💙 R$39,90 (contribuição generosa)\n\nO valor do código é só sugestão 🧡",
+   "v": "Prontinho, os bônus estão *todos com você* 🎉",
+   "d": 3
+  },
+  {
+   "t": "wait",
    "d": 4
+  },
+  {
+   "t": "txt",
+   "v": "Mandei tudo antes, sem pedir nada, porque *confio em você*. Agora conto com a sua contribuição para este trabalho continuar de pé 🙏\n\nSe puder, contribua mais uma vez:\n\n❤️ R$19,90\n🧡 R$24,90\n💚 R$29,90 (mais escolhido)\n💛 R$34,90\n💙 R$39,90 (contribuição generosa)\n\nE quem puder dar mais, ajuda ainda mais gente 💛",
+   "d": 6
   },
   {
    "t": "wait",
@@ -590,14 +599,14 @@ const ROTEIRO={
  "kit_f1": [
   {
    "t": "txt",
-   "v": "Conseguiu ver o cardápio? 😊 Quando puder, o Pix do bônus está aqui em cima.",
+   "v": "Conseguiu abrir o cardápio? 😊 Ainda estou esperando a sua contribuição do bônus. O Pix está aqui em cima 👆",
    "d": 3
   }
  ],
  "kit_f2": [
   {
    "t": "txt",
-   "v": "Conto com você para o bônus 🧡 É rapidinho.",
+   "v": "Eu confiei em você e mandei tudo 🧡 Não deixa para depois: se puder, faz o seu Pix agora, leva um minutinho.",
    "d": 3
   },
   {
@@ -738,4 +747,4 @@ const ROTEIRO={
   }
  ]
 };
-const SEGUE={"abertura": [[360, "abertura_f1"], [540, "abertura_f2"], [1260, "abertura_f3"]], "entrega": [[3600, "entrega_f1"], [14400, "entrega_f2"], [36000, "entrega_f3"], [79200, "entrega_f4"], [165600, "entrega_f5"], [208800, "entrega_f6"]], "pago": [[1, "kitlista"]], "kitlista": [[7200, "kit"]], "kit": [[7200, "kit_f1"], [18000, "kit_f2"]], "pago2": [[18000, "pago2_f1"]]};
+const SEGUE={"abertura": [[360, "abertura_f1"], [540, "abertura_f2"], [1260, "abertura_f3"]], "entrega": [[3600, "entrega_f1"], [14400, "entrega_f2"], [36000, "entrega_f3"], [79200, "entrega_f4"], [165600, "entrega_f5"], [208800, "entrega_f6"]], "pago": [[1, "kit"]], "kit": [[7200, "kit_f1"], [18000, "kit_f2"]]};
