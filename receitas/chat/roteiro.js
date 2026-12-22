@@ -260,6 +260,15 @@ const ROTEIRO={
   },
   {
    "t": "wait",
+   "d": 5
+  },
+  {
+   "t": "txt",
+   "v": "E se o seu coração pedir, pode ir *além do sugerido* 💛\n\nR$ 50, R$ 70, R$ 100... Cada real a mais ajuda estas receitas a chegarem a mais gente que senta à mesa e acha que *não pode comer nada*. 🍞",
+   "d": 6
+  },
+  {
+   "t": "wait",
    "d": 4
   },
   {
