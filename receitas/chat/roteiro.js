@@ -31,8 +31,8 @@ const ROTEIRO={
  "abertura": [
   {
    "t": "txt",
-   "v": "Que bom que você chegou 🧡\nEu sou a *Dra. Fátima*, médica e nutricionista.",
-   "d": 4
+   "v": "Que bom que você chegou 🧡\nEu sou a *Dra. Fátima*, médica e nutricionista.\n\nSe você tem *diabetes, pré-diabetes ou glicemia alta*, presta atenção no que eu vou te mostrar 👇",
+   "d": 5
   },
   {
    "t": "wait",
@@ -49,7 +49,7 @@ const ROTEIRO={
   },
   {
    "t": "audio",
-   "v": "https://track.nexustracker.online/f/fd2bd6e6f522f/audio-1-abertura-v2.mp3",
+   "v": "https://track.nexustracker.online/f/fd2bd6e6f522f/audio-1-abertura-v3.mp3",
    "d": 7
   },
   {
@@ -58,7 +58,7 @@ const ROTEIRO={
   },
   {
    "t": "txt",
-   "v": "Me diz uma coisa: há quanto tempo você come vendo os outros saborearem o que você \"não pode\"? 😔",
+   "v": "Me diz uma coisa: desde que a *glicemia subiu*, há quanto tempo você vê a família comendo e ouve \"isso você não pode\"? 😔",
    "d": 6
   },
   {
@@ -67,7 +67,7 @@ const ROTEIRO={
   },
   {
    "t": "txt",
-   "v": "Pão quentinho. Bolo de vó. Sobremesa no domingo. 🍞🍰\n\nJuntei receitas *com muito menos açúcar* para você voltar a sentar à mesa com gosto, sem passar vontade.",
+   "v": "Aí você corta tudo, aguenta uns dias, a vontade aperta, come escondido… e depois vem a *culpa* e o medo de medir a glicemia. 💔\n\n*Chega disso.* Juntei receitas *para quem precisa cuidar da glicemia*: pão, bolo e sobremesa com *muito menos açúcar*, para você voltar a sentar à mesa com gosto.",
    "d": 7
   },
   {
@@ -76,7 +76,7 @@ const ROTEIRO={
   },
   {
    "t": "img",
-   "v": "https://track.nexustracker.online/f/fd2bd6e6f522f/img-2-materiais.jpg",
+   "v": "https://track.nexustracker.online/f/fd2bd6e6f522f/img-2-materiais-v2.jpg",
    "d": 3
   },
   {
@@ -85,7 +85,7 @@ const ROTEIRO={
   },
   {
    "t": "txt",
-   "v": "✨ *Olha o que vai chegar no seu celular hoje* ✨\n\n🍞 *Pão quentinho* sem açúcar na massa, para passar a manteiga e ver derreter\n🍰 *Bolos de vó* para o café da tarde\n🍮 *A sobremesa de volta* no almoço de domingo\n☕ *Café da manhã* de dar água na boca\n🍲 *Almoço, jantar e lanches* que a casa inteira come junto\n🎄 *A mesa de Natal completa*, para ninguém ficar só olhando 🧡\n\nSão *9 materiais*, com passo a passo e ingrediente de supermercado.",
+   "v": "✨ *Olha o que vai chegar no seu celular hoje, pensado para quem tem glicemia alta* ✨\n\n🍞 *Pão quentinho* sem açúcar na massa, para passar a manteiga e ver derreter\n🍰 *Bolos de vó* para o café da tarde\n🍮 *A sobremesa de volta* no almoço de domingo\n☕ *Café da manhã* de dar água na boca\n🍲 *Almoço, jantar e lanches* que a casa inteira come junto\n🎄 *A mesa de Natal completa*, para ninguém ficar só olhando 🧡\n\nSão *9 materiais* com o olhar de *médica e nutricionista*, passo a passo e ingrediente de supermercado.",
    "d": 7
   },
   {
@@ -101,14 +101,14 @@ const ROTEIRO={
  "abertura_f1": [
   {
    "t": "txt",
-   "v": "Ainda está por aí? 🧡 As receitas já estão separadas para você.\n\nPosso te mandar agora? 🧡",
+   "v": "Ainda está por aí? 🧡 Glicemia alta não é castigo, e as suas receitas já estão separadas.\n\nPosso te mandar agora? 🧡",
    "d": 2
   }
  ],
  "abertura_f2": [
   {
    "t": "txt",
-   "v": "O pão de frigideira fica pronto em 10 minutos 🍞 Quer receber para fazer hoje?",
+   "v": "Hoje à noite ainda dá para comer pão sem aquela culpa: o de frigideira fica pronto em 10 minutos 🍞 Quer receber?",
    "d": 3
   }
  ],
