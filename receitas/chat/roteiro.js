@@ -513,12 +513,12 @@ const ROTEIRO={
   },
   {
    "t": "audio",
-   "v": "https://track.nexustracker.online/f/fd2bd6e6f522f/audio-3-bonus-v2.mp3",
-   "d": 6
+   "v": "https://track.nexustracker.online/f/fd2bd6e6f522f/audio-3-bonus-v3.mp3",
+   "d": 7
   },
   {
    "t": "wait",
-   "d": 12
+   "d": 20
   }
  ],
  "kitlista": [
