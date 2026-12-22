@@ -36,7 +36,16 @@ const ROTEIRO={
   },
   {
    "t": "wait",
-   "d": 4
+   "d": 2
+  },
+  {
+   "t": "audio",
+   "v": "https://track.nexustracker.online/f/fd2bd6e6f522f/audio-1-abertura.mp3",
+   "d": 8
+  },
+  {
+   "t": "wait",
+   "d": 20
   },
   {
    "t": "txt",
@@ -54,12 +63,30 @@ const ROTEIRO={
   },
   {
    "t": "wait",
+   "d": 3
+  },
+  {
+   "t": "img",
+   "v": "https://track.nexustracker.online/f/fd2bd6e6f522f/img-1-pao.jpg",
+   "d": 3
+  },
+  {
+   "t": "wait",
    "d": 6
   },
   {
    "t": "txt",
    "v": "Olha o que vai chegar no seu celular 👇\n\n🍞 Pão quentinho sem açúcar na massa\n🍰 Bolos de vó\n🍮 A sobremesa de volta\n☕ Café, almoço, jantar e lanches\n🎄 A mesa de Natal completa",
    "d": 7
+  },
+  {
+   "t": "wait",
+   "d": 4
+  },
+  {
+   "t": "img",
+   "v": "https://track.nexustracker.online/f/fd2bd6e6f522f/img-2-materiais.jpg",
+   "d": 3
   },
   {
    "t": "wait",
@@ -234,6 +261,15 @@ const ROTEIRO={
   {
    "t": "wait",
    "d": 4
+  },
+  {
+   "t": "audio",
+   "v": "https://track.nexustracker.online/f/fd2bd6e6f522f/audio-2-contribuicao.mp3",
+   "d": 5
+  },
+  {
+   "t": "wait",
+   "d": 10
   },
   {
    "t": "txt",
@@ -456,6 +492,24 @@ const ROTEIRO={
   {
    "t": "wait",
    "d": 4
+  },
+  {
+   "t": "img",
+   "v": "https://track.nexustracker.online/f/fd2bd6e6f522f/img-3-bonus.jpg",
+   "d": 3
+  },
+  {
+   "t": "wait",
+   "d": 4
+  },
+  {
+   "t": "audio",
+   "v": "https://track.nexustracker.online/f/fd2bd6e6f522f/audio-3-bonus.mp3",
+   "d": 6
+  },
+  {
+   "t": "wait",
+   "d": 12
   }
  ],
  "kitlista": [
