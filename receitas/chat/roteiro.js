@@ -603,8 +603,8 @@ const ROTEIRO={
   },
   {
    "t": "txt",
-   "v": "Prontinho, os bônus estão *todos com você* 🎉",
-   "d": 2
+   "v": "🎁 *Pronto, o seu bônus está todo aqui com você!*\n\nAgora deixa eu te falar de coração…\n\nQuem descobre o diabetes muitas vezes perde mais que o açúcar: perde a *alegria de sentar à mesa*. Come separado, fica só olhando o bolo, se sente dando trabalho para a família. 💔\n\n*É contra isso que eu trabalho.* Cada receita aqui foi separada para ajudar a devolver essa alegria.",
+   "d": 3
   },
   {
    "t": "wait",
@@ -612,7 +612,7 @@ const ROTEIRO={
   },
   {
    "t": "txt",
-   "v": "Mandei tudo antes, sem pedir nada, porque *confio em você*. Agora conto com a sua contribuição para este trabalho continuar de pé 🙏\n\nSe puder, contribua mais uma vez:\n\n❤️ R$19,90\n🧡 R$24,90\n💚 R$29,90 (mais escolhido)\n💛 R$34,90\n💙 R$39,90 (contribuição generosa)\n\nE quem puder dar mais, ajuda ainda mais gente 💛",
+   "v": "Se esse presente já te deu um pouco de esperança, *me ajuda a levar isso para mais gente* 🙏\n\nContribua mais um pouquinho, do tamanho que você puder. É isso que valoriza o meu trabalho e mantém este projeto vivo:\n\n❤️ R$19,90\n🧡 R$24,90\n💚 R$29,90 (mais escolhido)\n💛 R$34,90\n💙 R$39,90 (contribuição generosa)\n\nE quem puder ir além, ajuda a próxima pessoa que acabou de receber o diagnóstico 💛",
    "d": 3
   },
   {
@@ -671,15 +671,15 @@ const ROTEIRO={
  "kit_f1": [
   {
    "t": "txt",
-   "v": "Conseguiu abrir o cardápio? 😊 Ainda estou esperando a sua contribuição do bônus. O Pix está aqui em cima 👆",
+   "v": "Já abriu o cardápio de 30 dias? 😊 Se ele facilitou o seu dia, me ajuda a continuar: o Pix está aqui em cima 👆",
    "d": 2
   }
  ],
  "kit_f2": [
   {
    "t": "txt",
-   "v": "Eu confiei em você e mandei tudo 🧡 Não deixa para depois: se puder, faz o seu Pix agora, leva um minutinho.",
-   "d": 2
+   "v": "Neste momento tem alguém que acabou de ver o exame e acha que nunca mais vai comer um pedaço de bolo. 💔\n\nA sua contribuição me ajuda a chegar até essa pessoa. Se puder, faz o seu Pix agora, leva um minutinho 🧡",
+   "d": 3
   },
   {
    "t": "wait",
